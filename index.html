@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Password Checker</title>
+
+    <style>
+    #PC{
+		width:500px;
+		padding: 20px;
+		margin: auto;
+		background-color: wheat;
+		box-shadow: 2px 3px 10px rgba(0,0,0, 0.8);
+        justify-content: center;
+        margin-bottom: 50px;
+        margin-top: 50px;
+		}
+
+    body{
+        background-color: rgb(117, 95, 160);
+        font-family: 'Gill Sans';
+    }
+
+    h1{
+        color: darkmagenta;
+    }
+
+    h3{
+        color:darkmagenta;
+    }
+
+    p{
+         color: darkmagenta;
+    }
+    </style>
+</head>
+
+<body>
+
+<div id="PC">
+<center>
+<h1>Login Password</h1>
+<br>
+<Small>Hint: I am a gift that you can receive and also a concept of time. What am I? (Capitalize all letters)</Small>
+<br><br>
+    <h3>Password:</h3>
+    <input type="text" id="Password" placeholder="Enter password here">
+    <br><br>
+    <button type="submit" py-click="Login" class="btn btn-success">LOGIN</button>
+    <br><br>
+    <p id="ConfirmationMessage"></p>
+</center>
+</div>
+    
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
